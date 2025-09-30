@@ -1,0 +1,100 @@
+.SkillHero{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    margin-bottom: 40px;
+    padding-top:25px;
+}
+
+.SkillHero-Container{
+    display: flex;
+    width: 100%;
+    height: 85vh;
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.SkillHero-Content{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin-left: 60px;
+    gap: 20px;
+}
+
+.SkillHero-tagline{
+    margin-top: 50px;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #fff;
+    text-align: justify;
+    opacity: 0;
+    animation: fadeUp 1s ease-out forwards;
+   
+}
+
+.SkillHero-Items{
+    
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+    gap: 30px;
+    justify-content: center;
+    opacity: 0;
+    animation: fadeUp 1s ease-out forwards;
+    animation-delay: 2s;
+}
+
+.SkillItem{
+    font-size: 1.5rem;
+    color: #f39c12;
+}
+
+.skillDivider{
+    border: solid #fff 1.5px;
+    
+}
+
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(-10px);
+    }
+}
+
+
+
+@media (max-width: 600px)
+{
+
+    .SkillHero-Container{
+        background-position: center;
+         overflow-x: hidden;
+    }
+    .SkillHero-Content{
+        width: 300px;
+        gap: 10px;
+    }
+    .SkillHero-tagline{
+        font-size: 1.2rem;
+        padding: 15px;
+        margin-bottom: 0px;
+    }
+
+    .SkillHero-Items{
+        display: flex;
+        margin-top: 0px;
+        gap: 10px;
+    }
+
+    .SkillItem{
+        font-size: 1rem;
+    }
+}
+

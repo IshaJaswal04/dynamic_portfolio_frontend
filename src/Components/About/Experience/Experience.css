@@ -1,0 +1,218 @@
+.Big-container {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    width: 100%;
+    background-color: #1a1a1a;
+    
+
+}
+
+.Experience-Container {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    padding: 50px 20px 50px 0px;
+    
+
+
+    justify-content: center;
+    align-content: center;
+    width: 80%;
+    /* border: solid black 2px; */
+}
+
+.Education {
+    justify-content: center;
+    align-content: center;
+    padding: 30px;
+    /* border: solid white 2px; */
+    width: 45%;
+
+}
+
+.Experience {
+    flex: 1;
+    background: rgba(44, 43, 43, 0.6);
+    padding : 20px 30px 30px 30px;
+    border-radius: 20px;
+    width: 40%;
+    height: 485px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+     /* border: solid white 2px; */
+
+
+
+}
+
+.Experience:hover
+{
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(251, 198, 107, 0.2);
+}
+
+.Education h2,
+.Experience h2 {
+    color: #f39c12;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    
+}
+
+
+
+
+.timeline {
+    position: relative;
+    margin-left: 20px;
+    border-left: 3px solid #f39c12;
+    padding-left: 20px;
+}
+
+.timeline-item {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.timeline-dot {
+    width: 12px;
+    height: 12px;
+    background: #f39c12;
+    border-radius: 50%;
+    position: absolute;
+    left: -28px;
+    top: 5px;
+}
+
+.timeline-desc{
+    color: #fff;
+}
+
+.timeline-content .date {
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+    margin-top: 20px;
+}
+
+
+.timeline-item span {
+    color: #aaa;
+    
+}
+
+.timeline-content h3 {
+    margin: 5px 0;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.experience-card {
+    border-bottom: 1px solid #f39c12;
+    padding: 15px 0;
+}
+
+.experience-card .date {
+    font-size: 14px;
+    font-weight: bold;
+    color:#aaa;
+}
+
+.experience-card h3 {
+    margin: 5px 0;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.experience-card p{
+    color: #fff;
+}
+
+@media (max-width: 600px)
+{
+    .Big-container{
+        width: 100%;
+        overflow-x: hidden;
+        margin: 0;
+        padding-top: 50px;
+        padding-bottom: 50px;
+        /* border: solid red 5px; */
+    }
+
+    .Experience-Container{
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        padding: 30px;
+        
+    }
+
+    .Education{
+
+        width: 90%;
+        padding: 0;
+
+    }
+
+    .timeline-item{
+        width: 100%;
+    }
+
+
+
+    .timeline-content{
+        width: 200px;
+    }
+
+    
+
+    .Experience{
+        width: 250px;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 1024px)
+{
+    .Big-container{
+        width: 100%;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+        /* border: solid red 5px; */
+    }
+
+    .Experience-Container{
+        display: flex;
+        flex-direction: column;
+        
+    }
+
+    .Education{
+        width: 90%;
+    }
+
+    .timeline{
+        width: 100%;
+    }
+
+    .timeline-content{
+        width: 10%;
+    }
+
+
+
+
+    .timeline-content{
+        width: 90%;
+    }
+
+    
+
+    .Experience{
+        width: 90%;
+        align-items: center;
+        justify-content: center;
+    }
+}

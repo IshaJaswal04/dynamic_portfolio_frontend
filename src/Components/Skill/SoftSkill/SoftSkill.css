@@ -1,0 +1,99 @@
+.Softskills{
+    display:flex;
+    flex-direction: column;
+    height: 400px;
+    background-color: black;
+    padding:0px 20px 20px 20px;
+    gap: 30px;
+    /* border: solid 2px white; */
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.SoftSkillsContent{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    /* border: solid 2px white; */
+    gap: 20px;
+}
+
+.Softskills-heading{
+    color: #f5b544;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin:0px 10px 10px 10px;
+}
+
+.SoftskillsContainer{
+    display: flex;
+    flex-direction: column;
+    width: 17%;
+    height: 150px;
+    color: #fff;
+    /* border: solid 2px white; */
+    background-color: #141414;
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+.SoftskillsContainer:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(251, 198, 107, 0.3);
+}
+
+.softskill-title{
+    font-size: 1.5rem;
+    font-weight: 600;
+    color:#f5b544;
+    margin: 10px;
+}
+
+.softskill-desc{
+    font-size: 1.1rem;
+    font-weight: 400;
+    text-align: center;
+}
+
+
+@media (max-width: 600px)
+{
+    .Softskills{
+        height: 175vh;
+        overflow-x: hidden;
+    }
+    .SoftSkillsContent{
+        display:flex;
+        flex-direction: column;
+    }
+
+    .SoftskillsContainer{
+
+        width: 70vw;
+        height: 40vw;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 1024px)
+{
+    
+    .Softskills{
+        height: 100vh;
+    }
+    .SoftSkillsContent{
+        display:flex;
+        flex-direction: column;
+    }
+
+    .SoftskillsContainer{
+
+        width: 310px;
+        height: 40vwh
+    }
+}

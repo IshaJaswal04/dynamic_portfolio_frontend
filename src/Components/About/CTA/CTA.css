@@ -1,0 +1,95 @@
+.CTAbout{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    width: auto;
+}
+
+.AboutCTA{
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+    height:260px;
+    width: 100%;
+    position: relative;
+    justify-content: center;
+    align-content: center;
+    /* padding: 20px; */
+   
+
+}
+
+.AboutCTA::before{
+    content: "";
+    position: absolute;
+    top:0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.8);
+}
+
+.AboutCTA-Content{
+    display:flex;
+    flex-direction: column;
+    z-index: 1;
+    color:#fff;
+    text-align: center;
+    padding: 30px;
+    align-items: center;
+    
+    
+
+}
+
+.CTA-Text{
+    font-size: 2rem;
+    font-weight: 500;
+    font-family: cursive;
+}
+
+.CTA-Button{
+    padding-top: 40px;
+}
+
+.btn-container{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.cta-btn{
+    background: transparent;
+    width: 120px;
+    height: 50px;
+    color:#fff;
+    border: solid white 2px;
+}
+
+.cta-btn:hover{
+    color: #f39c12;
+}
+
+@media (max-width: 600px){
+
+    .CTAbout{
+        width: 100%;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+        /* border: solid red 5px; */
+    }
+
+    .CTA-Text{
+        font-size: 1.5rem;
+    }
+
+    .btn-container{
+        width: 100%;
+        justify-content: center;
+    }
+
+    .cta-btn{
+        width: 100px;
+    }
+}
+

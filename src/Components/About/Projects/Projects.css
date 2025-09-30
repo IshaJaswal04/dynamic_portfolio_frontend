@@ -1,0 +1,142 @@
+.projects-container{
+    /* width: 100%; */
+    background-color: rgb(46, 44, 44);
+    color: #fff;
+    padding: 30px;
+}
+
+.project-title{
+    font-size: 2.3rem;
+    font-weight: 500;
+    color: #f39c12;
+    text-align: center;
+
+}
+
+.project-title::after {
+    content: "";
+    display:block;
+    width: 150px;
+    height: 1.5px;
+    margin : 10px auto 0;
+    background: linear-gradient(90deg, #FF930F, #FFF95B);
+    border-radius: 5px;
+
+
+}
+
+.projects-slider {
+    width: 70%;
+    
+    margin: auto;
+    justify-content: center;
+    /* background: rgba(224,224,224,0.3); */
+    
+
+}
+
+.project-card {
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-items: center;
+    text-align: justify;
+    
+    
+   
+}
+
+.project-card h3 {
+    text-align: center;
+    font-size: 1.6rem;
+    color:#f39c12;
+}
+
+.project-card p {
+    text-align: center;
+    font-size: 1rem;
+    padding: 0 20px 20px 20px;
+}
+
+.project-ss{
+    max-width: 80%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.projects-btn{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.ProjectButton{
+    width: 120px;
+    height: 40px;
+    font-size: 1rem;
+    background: transparent;
+    color: #fff;
+    border: solid white 0.8px;
+    
+}
+
+
+@media (max-width: 600px){
+    .projects-container{
+
+        width: 100%;
+        height: 100vh;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+        /* border: solid red 5px; */
+        justify-content: center;
+
+    }
+
+    .project-title{
+       
+        padding-bottom: 20px;
+        padding-top: 40px;
+    }
+
+    .projects-slider{
+        width: 82%;
+        padding: 0px 20px 0px 10px;
+        
+        gap: 30px;
+    }
+
+    .project-ss{
+        width: 250px;
+        height: auto;
+        display: block;
+    }
+
+    .project-card{
+
+        padding: 0;
+        
+        h3{
+            font-size: 1.3rem;
+
+        }
+
+        p{
+            text-align: justify;
+        }
+    }
+
+    .projects-btn
+    {
+        width: 100%;
+        padding: 10px;
+        justify-content: center;
+    }
+
+    .ProjectButton{
+        width: 100%;
+        padding: 10px;
+    }
+}

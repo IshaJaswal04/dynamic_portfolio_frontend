@@ -1,0 +1,273 @@
+.footer{
+    display: flex;
+    background-color: black;
+    /* border: white solid 2px; */
+    height: 100%;
+    width: 100%;
+    justify-content: center;
+}
+
+.footer-list{
+    color: white;
+    list-style: none;
+    width: 90%;
+    height: 100%;
+    padding: 40px;
+    /* border: white solid 2px; */
+    justify-items: center;
+
+}
+
+
+
+.footer-Content{
+    display: flex;
+    flex-direction: row;
+    text-align: start;
+   
+    gap: 40px;
+    width: 100%;
+    padding-left: 40px;
+   
+
+      /* border: white solid 2px; */
+
+    
+}
+
+.footer-logo{
+    width: 600px;
+    justify-content: start;
+    /* border: solid 2px white; */
+
+}
+
+.foot-logo
+{
+    width: 250px;
+    height: 200px;
+    /* border: solid 2px white; */
+
+}
+
+
+
+.Info{
+    display:flex;
+    flex-direction: column;
+    width: 100%;
+    padding-left: 40px;
+    /* border: white solid 2px; */
+    
+
+    h2{
+        margin-bottom: 20px;
+        font-size: 1.9rem;
+    }
+   
+}
+
+.Info-list{
+    list-style: none;
+    font-size: 1.3rem;
+    margin-bottom:10px;
+
+}
+
+
+.Quick-Links{
+      /* border: white solid 2px; */
+      display:flex;
+      width: 100%;
+      padding-left: 40px;
+    flex-direction: column;
+    
+
+    h2{
+        margin-bottom: 20px;
+        font-size: 1.9rem;
+    }
+}
+
+.Links{
+    list-style: none;
+     
+
+}
+.link{
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.3rem;
+     
+}
+
+.content{
+    margin-bottom: 10px;
+}
+
+.link:hover{
+    text-decoration: underline;
+    color:white;
+    
+}
+
+.Follow{
+
+    display: flex;
+    flex-direction: column;
+    padding-left: 40px;
+    width: 100%;
+    /* border: white solid 2px; */
+   
+
+    h2{
+        margin-bottom: 20px;
+        font-size: 1.9rem;
+    }
+}
+.footer-icon{
+   
+    list-style: none;
+    margin-bottom: 20px;
+
+   
+}
+
+.icon{
+    display:flex;
+    flex-direction: row;
+}
+
+.icon-desc{
+    margin: 10px;
+    font-size: 1.3rem;
+    color: white;
+}
+
+.sociallink{
+    text-decoration: none;
+    color: white;
+    
+}
+
+.sociallink:hover{
+    text-decoration: underline;
+}
+
+@media (max-width: 600px){
+
+   .footer {
+        width: 89.3%;
+        padding: 20px;
+        align-items: center;
+    }
+
+    .footer-Content {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        padding: 0;  /* remove big left padding */
+        align-items: center; /* center children */
+        text-align: center;
+    }
+
+    .footer-logo {
+        width: 100%;       /* scale down */
+        max-width: 250px;  /* don't overflow */
+    }
+
+    .Info,
+    .Quick-Links,
+    .Follow {
+        width: 100%;
+        padding: 0; /* remove extra padding */
+    }
+
+    .Info h2,
+    .Quick-Links h2,
+    .Follow h2 {
+        font-size: 1.5rem;
+    }
+
+    .Info-list,
+    .Links,
+    .footer-icon {
+        font-size: 1rem;
+    }
+
+   .Follow{
+    align-items: center;
+    margin: 0;
+    padding: 0;
+   }
+
+}
+
+@media (min-width: 600px) and (max-width: 1024px)
+{
+     .footer {
+        width: 94.8%;
+        padding: 20px;
+        align-items: center;
+    }
+
+    .footer-Content {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        padding: 0;  /* remove big left padding */
+        align-items: center; /* center children */
+        text-align: center;
+    }
+
+    .footer-logo {
+        width: 100%;       /* scale down */
+        max-width: 250px;  /* don't overflow */
+    }
+
+    .Info,
+    .Quick-Links,
+    .Follow {
+        width: 100%;
+        padding: 0; /* remove extra padding */
+    }
+
+    .Info h2,
+    .Quick-Links h2,
+    .Follow h2 {
+        font-size: 1.5rem;
+    }
+
+    .Info-list,
+    .Links,
+    .footer-icon {
+        font-size: 1rem;
+    }
+
+   .Follow{
+    align-items: center;
+    margin: 0;
+    padding: 0;
+   }
+
+}
+
+
+@media (min-width: 1024px) and (max-width: 1440px)
+{
+    .footer {
+        width: 96.9%;
+        padding: 20px;
+        align-items: center;
+    }
+
+  .Follow{
+
+    display: flex;
+    overflow-x: hidden;
+    padding: 0;
+    margin: 0;
+  }
+}
+
+

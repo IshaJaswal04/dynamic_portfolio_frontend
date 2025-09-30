@@ -1,0 +1,126 @@
+.ContactHero{
+    display:flex;
+    width: 100%;
+    padding-top:25px;
+}
+
+.ContactHero-Container{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 85vh;
+    background-size: cover;
+    background-position: top;
+    position:relative;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}
+
+.ContactHero-Container::after{
+    content: "";
+    position:absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+
+
+}
+
+.ContactHero-Content{
+    display:flex;
+    flex-direction: column;
+    border-radius: solid white 2px;
+    color: #fff;
+    z-index: 1;
+}
+
+.contacthero-title{
+    font-size: 2rem;
+    font-weight: 800;
+    color: #ff9800;
+    opacity: 0;
+    animation: fadeUp 1s ease-out forwards;
+    animation-delay: 0.8s;
+}
+
+.contacthero-desc{
+    margin-top: 10px;
+    font-size: 1.3rem;
+    color: #fff;
+    font-family: cursive;
+    opacity: 0;
+    animation: fadeUp 1s ease-out forwards;
+    animation-delay: 1.1s;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 600px)
+{
+    .ContactHero{
+        width: 100%;
+        margin-bottom: 20px;
+    
+    }
+
+    .ContactHero-Container{
+        width: 100%;
+        height: 80vh;
+       
+    }
+
+    .ContactHero-Content{
+        display: flex;
+        gap: 10px;
+        
+    }
+
+    .contacthero-title{
+        font-size: 1.8rem;
+    }
+
+    .contacthero-desc{
+        font-size: 1.1rem;
+    }
+}
+
+
+@media (min-width: 600px) and (max-width: 1024px)
+{
+    .ContactHero{
+        width: 100%;
+        margin-bottom: 20px;
+    
+    }
+
+    .ContactHero-Container{
+        width: 100%;
+        height: 60vh;
+       
+    }
+}
+
+@media (min-width: 1024px) and (max-width: 1440px)
+{
+    .ContactHero{
+        display: flex;
+        
+    }
+
+    .ContactHero-Content{
+        display: flex;
+        
+        justify-content: center;
+
+    }
+}
+

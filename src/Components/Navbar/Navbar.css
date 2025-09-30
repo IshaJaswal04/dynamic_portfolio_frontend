@@ -1,0 +1,136 @@
+.navbar {
+  display: flex;
+  flex-direction: row;
+    padding: 10px;
+    background: black;
+    justify-content: space-between; 
+    align-items: center;
+    width:100%;
+    height: 50px;
+    position: fixed;
+    gap: 0;
+    opacity:100%;
+    z-index: 2;
+    overflow: visible;
+}
+  
+  .navbar-list {
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+    list-style: none;
+    width: 500px;
+    margin: 0;
+    padding: 0;
+    justify-content: flex-start;
+
+
+  }
+  
+  .navbar-link {
+    color: white;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: 400;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  }
+  
+  .navbar-link:hover {
+    text-decoration: underline;
+    color:#c18f59;
+  }
+
+  .hamburger{
+    display: none;
+    flex-direction: column;
+    font-size: 28px;
+    gap: 5px;
+    color: white;
+    cursor: pointer
+  }
+
+  .hamburger span{
+    width: 25px;
+    height: 3px;
+    background: white;
+    border-radius: 3px;
+    transition: 0.3s;
+  }
+  .logo{
+    width: 180px;
+    height: 140px;
+    margin-top: 0;
+    align-items: left;
+  }
+
+ @media (max-width: 600px) {
+
+  .navbar{
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    justify-content: space-between;
+    
+    padding-left: -80px;
+  }
+  .navbar-list {
+    position: absolute;
+    top: 60px;
+    right: -10px;
+    background: #333;
+    flex-direction: column;
+    width: 180px;
+    text-align: center;
+    display: none;
+    gap: 20px;
+    padding: 5px 0;
+    z-index: 1000;
+  }
+
+  .navbar-list.open {
+    display: flex;
+    /* z-index: 1100; */
+     animation: slideDown 0.3s ease-in-out;
+  }
+
+  .hamburger {
+    display: flex;
+    margin-right: 40px;
+    
+    z-index: 2100;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width : 600px) and (max-width: 1024px)
+{
+  .navbar{
+    width: 100%;
+    justify-content: space-between;
+    
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1440px)
+{
+  .navbar{
+    width: 100%;
+    justify-content: space-between;
+    gap: 0px;
+    
+  }
+
+  
+}
+
+  
