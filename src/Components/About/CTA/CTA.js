@@ -26,7 +26,7 @@ function CTA() {
                         <div className="CTA-Text">{item.text}</div>
                         <div className="btn-container">
                             <div className="CTA-Button">
-                                <Link to="http://localhost:3000/contact"><button className="cta-btn">{item.button_text}</button></Link>
+                                <Link to="https://dynamic-portfolio-frontend-iota.vercel.app/contact"><button className="cta-btn">{item.button_text}</button></Link>
                             </div>
                             <div className="CTA-Button">
                                 <Link to={item.resume}><button className="cta-btn">Download Resume</button></Link>
